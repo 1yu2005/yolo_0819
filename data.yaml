@@ -1,0 +1,46 @@
+# 高速公路设施标注数据 配置文件（由 COCO128 演示配置调整而来）
+# 数据路径（相对本文件所在目录 homework_code）
+path: ./yolo_train_data
+
+# 训练集 / 验证集：train.txt / val.txt 由 train.py 启动时自动按固定 seed 重新生成
+train: train.txt
+val: val.txt
+
+# 类别数量（与 classes.txt 一致，共 33 类）
+nc: 33
+
+# 类别名称（取自 classes.txt / notes.json，保持 id 顺序一致）
+names:
+  0: anti_collision_bucket
+  1: anti_collision_pier
+  2: anti_glare_board
+  3: bridge_bearing
+  4: central_plant
+  5: culvert
+  6: drainage_ditch
+  7: emergency_phone
+  8: etc_antenna
+  9: fire_box
+  10: fire_pool
+  11: gore_area_plant
+  12: lane_indicator
+  13: lane_sign
+  14: led_screen
+  15: monitoring_equipment
+  16: parking
+  17: pipeline
+  18: road_marking
+  19: roadside_plant
+  20: slope
+  21: sound_barrier
+  22: toll_bar
+  23: toll_booth
+  24: toll_display
+  25: truck_scale
+  26: tunnel_body
+  27: tunnel_entrance
+  28: tunnel_fan
+  29: tunnel_lighting
+  30: warning_sign
+  31: wave_guardrail
+  32: zhuixingtong
